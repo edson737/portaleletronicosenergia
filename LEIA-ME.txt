@@ -1,0 +1,7 @@
+SITE MAQUIDAT
+- Abra index.html no navegador para visualizar.
+- Arquivos institucionais: politica-de-privacidade.html e termos-de-uso.html.
+- O layout usa Bootstrap 5.3.3, Bootstrap Icons e fontes do Google Fonts por CDN.
+- As fotos demonstrativas usam URLs do Unsplash; confira os termos/licenças e substitua pelas imagens da empresa quando forem enviadas.
+- Antes de publicar: revise os textos legais conforme os dados e práticas reais da empresa, teste telefone/e-mail, confirme endereço e informações cadastrais.
+- O telefone informado é fixo; por isso foi incluído como ligação, não como link de WhatsApp.
